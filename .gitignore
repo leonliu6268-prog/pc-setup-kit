@@ -16,3 +16,6 @@ xiyou/
 系统安装/介质源/
 工具/来源清单/claude-code-manifest.json
 codex/Codex-License.xml
+*.wim
+*.swm
+系统安装/临时分卷/

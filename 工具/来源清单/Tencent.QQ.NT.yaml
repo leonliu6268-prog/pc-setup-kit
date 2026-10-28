@@ -1,6 +1,5 @@
 ﻿# Created with YamlCreate.ps1 Dumplings Mod
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
-
 PackageIdentifier: Tencent.QQ.NT
 PackageVersion: 9.9.33.52230
 InstallerType: exe
