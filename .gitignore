@@ -19,3 +19,4 @@ codex/Codex-License.xml
 *.wim
 *.swm
 系统安装/临时分卷/
+系统安装/重试读回-*/
