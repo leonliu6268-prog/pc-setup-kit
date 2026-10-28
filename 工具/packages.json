@@ -1,0 +1,186 @@
+﻿[
+  {
+    "id": "Bandisoft.Bandizip",
+    "version": "7.47",
+    "url": "https://bandisoft.app/bandizip/BANDIZIP-SETUP-STD-X64.EXE",
+    "expectedSha256": "2A4557D43F5DD50F4E386CBDE16BC71DDA43555FA921DC8B22349D1C2B4BA401",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/b/Bandisoft/Bandizip/7.47/Bandisoft.Bandizip.installer.yaml",
+    "switches": {
+      "Silent": "/S",
+      "SilentWithProgress": "/auto",
+      "InstallLocation": "/D:\"<INSTALLPATH>\""
+    },
+    "type": "exe",
+    "key": "bandizip",
+    "file": "压缩/Bandizip.exe",
+    "manifestSha256": "F9952B2DAB58F78EF56F4A9CDA35CC77DB643435BC56329FD930DABA0BCB0E97",
+    "hashNote": "Official live installer differs from winget snapshot; publisher Bandisoft Authenticode Valid, version 7.47 verified on 2026-10-28.",
+    "downloaded": true,
+    "sha256": "2a4557d43f5dd50f4e386cbde16bc71dda43555fa921dc8b22349d1c2b4ba401",
+    "bytes": 7413240
+  },
+  {
+    "id": "Git.Git",
+    "version": "2.56.0.3",
+    "url": "https://github.com/git-for-windows/git/releases/download/v2.56.0.windows.3/Git-2.56.0.3-64-bit.exe",
+    "expectedSha256": "DC6D3DB061999136E139F31376C5582A9ED6F36A4EA12F15E54AD7FA2BFC0BF2",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Git/Git/2.56.0.3/Git.Git.installer.yaml",
+    "switches": {
+      "Silent": "/SP- /VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
+      "SilentWithProgress": "/SP- /SILENT /SUPPRESSMSGBOXES /NORESTART"
+    },
+    "type": "inno",
+    "key": "git",
+    "file": "GitHub/Git.exe",
+    "downloaded": true,
+    "sha256": "dc6d3db061999136e139f31376c5582a9ed6f36a4ea12f15e54ad7fa2bfc0bf2",
+    "bytes": 66837216
+  },
+  {
+    "id": "GitHub.GitHubDesktop",
+    "version": "3.6.10",
+    "url": "https://desktop.githubusercontent.com/releases/3.6.10-ffeefe5d/GitHubDesktopSetup-x64.exe",
+    "expectedSha256": "36CAE76228A32CFABCF2BF3E17E6BB3F4E294B70692CA88A163595E6603DD835",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/GitHub/GitHubDesktop/3.6.10/GitHub.GitHubDesktop.installer.yaml",
+    "switches": {
+      "Silent": "--silent",
+      "SilentWithProgress": "--silent"
+    },
+    "type": "exe",
+    "key": "github",
+    "file": "GitHub/GitHubDesktop.exe",
+    "downloaded": true,
+    "sha256": "36cae76228a32cfabcf2bf3e17e6bb3f4e294b70692ca88a163595e6603dd835",
+    "bytes": 269355808
+  },
+  {
+    "id": "Tencent.QQ.NT",
+    "version": "9.9.33.52230",
+    "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_x64_01.exe",
+    "expectedSha256": "B25C0D3CE9DF764074A9118D0DED927E1B2D7EBF60E306112E8DF18A040EC492",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/QQ/NT/9.9.33.52230/Tencent.QQ.NT.installer.yaml",
+    "switches": {
+      "Silent": "/s",
+      "SilentWithProgress": "/s"
+    },
+    "type": "exe",
+    "key": "qq",
+    "file": "通讯/QQ.exe",
+    "downloaded": true,
+    "sha256": "b25c0d3ce9df764074a9118d0ded927e1b2d7ebf60e306112e8df18a040ec492",
+    "bytes": 314581680
+  },
+  {
+    "id": "Tencent.WeChat.Universal",
+    "version": "4.2.0.9",
+    "url": "https://dldir1v6.qq.com/weixin/Universal/Windows/WeChatWin_4.2.0.exe",
+    "expectedSha256": "FC948730E854AE0E03E64AC57FFDE0F61B530D7A571D16DF411914BAD30A1526",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/Tencent/WeChat/Universal/4.2.0.9/Tencent.WeChat.Universal.installer.yaml",
+    "switches": {},
+    "type": "nullsoft",
+    "key": "wechat",
+    "file": "通讯/WeChat.exe",
+    "downloaded": true,
+    "sha256": "fc948730e854ae0e03e64ac57ffde0f61b530d7a571d16df411914bad30a1526",
+    "bytes": 259938920
+  },
+  {
+    "id": "TheDocumentFoundation.LibreOffice",
+    "version": "26.8.1.1",
+    "url": "https://mirrors.nju.edu.cn/tdf/libreoffice/stable/26.8.1/win/x86_64/LibreOffice_26.8.1_Win_x86-64.msi",
+    "expectedSha256": "C6298B10CFA1748BCBEDAD94C62CE771E240E5021BFD6D7A967CD571B04B5312",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/t/TheDocumentFoundation/LibreOffice/26.8.1.1/TheDocumentFoundation.LibreOffice.installer.yaml",
+    "switches": {
+      "InstallLocation": "INSTALLLOCATION=\"<INSTALLPATH>\""
+    },
+    "type": "msi",
+    "key": "office",
+    "file": "办公/LibreOffice.msi",
+    "downloaded": true,
+    "sha256": "c6298b10cfa1748bcbedad94c62ce771e240e5021bfd6d7a967cd571b04b5312",
+    "bytes": 374870016
+  },
+  {
+    "id": "Microsoft.VCRedist.2015+.x64",
+    "version": "14.51.36247.0",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/ebdab8e5-1d7b-4d9f-a11b-cbb1720c3b12/843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C/VC_redist.x64.exe",
+    "expectedSha256": "843068991DAAA1F73AD9F6239BCE4D0F6A07A51F18C37EA2A867E9BECA71295C",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/m/Microsoft/VCRedist/2015+/x64/14.51.36247.0/Microsoft.VCRedist.2015+.x64.installer.yaml",
+    "switches": {},
+    "type": "burn",
+    "key": "vcredist",
+    "file": "环境/VC_redist.x64.exe",
+    "downloaded": true,
+    "sha256": "843068991daaa1f73ad9f6239bce4d0f6a07a51f18c37ea2a867e9beca71295c",
+    "bytes": 18731856
+  },
+  {
+    "id": "Anthropic.Claude",
+    "version": "2.42304.2.0",
+    "url": "https://downloads.claude.ai/releases/win32/x64/2.42304.2/Claude-af65c0e384c1657459441aac3083c6e622789afe.msix",
+    "expectedSha256": "D737861F0DA3175C6B663172AF0E602494CD99FF1B350D57DAE5910A49519FC9",
+    "manifest": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/a/Anthropic/Claude/2.42304.2/Anthropic.Claude.installer.yaml",
+    "switches": {},
+    "type": "msix",
+    "key": "claude",
+    "file": "Claude/Claude.msix",
+    "downloaded": true,
+    "sha256": "d737861f0da3175c6b663172af0e602494cd99ff1b350d57dae5910a49519fc9",
+    "bytes": 297193685
+  },
+  {
+    "key": "chrome",
+    "id": "Google.Chrome",
+    "version": "156.0.8078.74",
+    "url": "https://dl.google.com/dl/chrome/install/googlechromestandaloneenterprise64.msi",
+    "file": "浏览器/Chrome.msi",
+    "expectedSha256": "",
+    "downloaded": true,
+    "sha256": "cf1757b01c3af403de494a1b702e2a96701fd10026f5b89be53741689ed25895",
+    "bytes": 170467328
+  },
+  {
+    "key": "codex",
+    "id": "OpenAI.Codex",
+    "version": "26.1023.6123.0",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix",
+    "file": "codex/Codex.msix",
+    "expectedSha256": "",
+    "downloaded": true,
+    "sha256": "9890e869a0d40fc00f396ce48ba05dc45ccb8bb36d151dcd1a2ff23d270f2e4d",
+    "bytes": 979149564
+  },
+  {
+    "key": "codexlicense",
+    "id": "OpenAI.Codex.License",
+    "version": "official-current",
+    "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-License.xml",
+    "file": "codex/Codex-License.xml",
+    "expectedSha256": "",
+    "downloaded": true,
+    "sha256": "c26569dbc30c1f630d49a9bd305b6496b1a467319f495b21d1fc7919d3c0481a",
+    "bytes": 2621
+  },
+  {
+    "key": "codexweb",
+    "id": "OpenAI.Codex.Bootstrap",
+    "version": "official-current",
+    "url": "https://get.microsoft.com/installer/download/9PLM9XGG6VKS?cid=website_cta_psi",
+    "file": "codex/CodexSetup.exe",
+    "expectedSha256": "",
+    "downloaded": true,
+    "sha256": "6a828b0df9e8ee43aa69cec15d825559a52c6f671b410a580dbaad31984b79ff",
+    "bytes": 813088
+  },
+  {
+    "key": "claudecode",
+    "id": "Anthropic.ClaudeCode",
+    "version": "2.1.312",
+    "url": "https://downloads.claude.ai/claude-code-releases/2.1.312/win32-x64/claude.exe",
+    "file": "Claude/claude.exe",
+    "expectedSha256": "6099672ebe5dcb518b67d1d32dde1e3360bc6bee1dae7f8d28a69c49acc7c865",
+    "downloaded": true,
+    "sha256": "6099672ebe5dcb518b67d1d32dde1e3360bc6bee1dae7f8d28a69c49acc7c865",
+    "bytes": 298690208
+  }
+]

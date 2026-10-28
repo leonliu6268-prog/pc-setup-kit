@@ -1,0 +1,55 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>新电脑 Windows 安装与软件使用手册</title><style>body{font:16px/1.8 "Microsoft YaHei",sans-serif;color:#243247;background:#f2f5f9;margin:0}main{max-width:1080px;margin:24px auto;padding:36px 48px;background:white;border-radius:14px}h1{font-size:30px;color:#102b55}h2{margin-top:32px;color:#153d71}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #d4deeb;padding:10px;text-align:left}th{background:#edf3fa}code{background:#eff2f6;padding:3px 6px;overflow-wrap:anywhere}.note{background:#fff5d9;padding:14px 18px;border-left:4px solid #d99512}.ok{background:#eaf5ef;padding:14px 18px}a{color:#076bc4}li{margin:9px 0}@media print{body{background:white}main{margin:0;padding:0}h2{break-after:avoid}tr{break-inside:avoid}}</style><main><h1>新电脑 Windows 安装与软件使用手册</h1><p>准备日期：2026-10-28 · 适用 AMD / Intel 的 x64 台式电脑 · 按你的安排：1 TB SSD，C 盘约 350 GB，余下为 D 盘。</p>
+<div class="note"><b>先装 Windows，再运行软件脚本。</b>安装 Windows 时只连接新 SSD 和安装 U 盘，暂时断开装有资料的机械硬盘及其他移动硬盘。不要在当前这台旧电脑上打开 U 盘的 setup.exe。</div>
+<h2>一、先认识这两个位置</h2><ul>
+<li><b>U 盘 WIN11_SETUP：</b>启动安装 Windows 用，制作时在旧电脑显示为 F 盘；换到新电脑后盘符可能不同。不要再次格式化。</li>
+<li><b>机械硬盘上的“装机”文件夹：</b>放着系统 ISO 备份、分类软件安装包、一键脚本和本手册。旧电脑路径为 G:\装机；接到新电脑后盘符变了也能运行。</li>
+<li>U 盘只使用约 30 GB 的 FAT32 启动分区。标称 2 TB 的剩余空间尚未通过格式化与全盘容量验真，不作为已验收存储使用。不要把唯一一份重要资料放进去。</li></ul>
+<h2>二、组装后首次开机</h2><ol>
+<li>断电完成接线：主板供电、CPU 供电、显卡供电、风扇/水泵、SSD。显示器接独立显卡的输出口。</li>
+<li>只保留新 SSD；暂不接机械硬盘。插入 WIN11_SETUP U 盘，优先用主板后面的 USB 接口。</li>
+<li>开机按 Delete 或主板手册指定的键进入 BIOS。首次 DDR5 内存训练可能需等待数分钟。</li>
+<li>确认 BIOS 能看到 CPU、内存和约 1 TB SSD；查看 CPU 温度、风扇和水泵是否正常。启用 UEFI、TPM 2.0 / AMD fTPM 及 Secure Boot，关闭 CSM（如有）。先保持内存默认设置，系统稳定后再考虑 EXPO。</li>
+<li>从启动菜单选择 <b>UEFI: 你的 USB 名称</b>。启动键按主板手册查找，通常为 F8/F11/F12 一类按键。不要选择旧硬盘或非 UEFI 启动项。</li></ol>
+<h2>三、安装 Windows 和划分 C 盘</h2><ol>
+<li>看到 Windows 安装界面，选择简体中文和合适的键盘布局，选择安装 Windows 11 / 全新安装。</li>
+<li>提示产品密钥时，已有正版密钥可输入；也可选“我没有产品密钥”继续，装好后用合法许可证激活。<b>镜像不是激活授权。</b></li>
+<li>系统版本按你的许可证选择家庭版或专业版。没有明确专业版需求时家庭版即可；不要装评估版或精简版。</li>
+<li>选择自定义安装 / 选择安装位置。此时只应有新 SSD 和 U 盘。<b>1 TB SSD 在这里通常显示约 931 GB；约 30 GB 是安装 U 盘。</b>只操作新 SSD。</li>
+<li>若新 SSD 确认全新且没有需要的文件，可删除它原有的分区，让它成为一整块未分配空间。<b>拿不准磁盘身份就停在这里，不能按“磁盘 0”盲选。</b></li>
+<li>选中新 SSD 的未分配空间，点新建 / 创建分区，大小输入 <b>358400 MB</b>（约 350 GiB）。允许 Windows 自动创建 EFI、MSR、恢复等小分区。实际 C 盘显示可能略少于 350 GB，属于预留分区与计量差异。</li>
+<li>选择刚建立的约 350 GB <b>主分区</b>安装 Windows；SSD 剩余的大块空间暂时保持未分配。不要把系统装到 EFI、恢复分区或 U 盘。</li>
+<li>等待复制文件。第一次自动重启时拔下 U 盘，或者在 BIOS 选择 SSD 的 Windows Boot Manager，避免再次进入安装界面。</li>
+<li>按向导完成联网、账号、地区和隐私选项。账号密码与验证码由你自己输入。</li></ol>
+<h2>四、建立 D 盘，再接机械硬盘</h2><ol>
+<li>进入桌面后，右键开始菜单 → 磁盘管理。找到同一块 1 TB SSD 剩余的未分配空间。</li>
+<li>右键未分配空间 → 新建简单卷 → 使用全部剩余容量 → 分配 <b>D</b> 盘符 → 文件系统 <b>NTFS</b> → 默认分配单元 → 快速格式化，卷标可写“软件与资料”。剩余容量一般约 580 GB。</li>
+<li>确认 C 盘和 D 盘正常后关机、断电，再接回机械硬盘。启动后确认机械硬盘资料完好。若盘符不是 G 也没关系，脚本使用相对位置。</li>
+<li>进入设置 → Windows 更新，多次检查并安装更新，按提示重启。再去主板、AMD / NVIDIA 官方网站按<b>实际型号</b>安装芯片组、网卡/Wi-Fi、显卡驱动。不使用驱动合集或第三方万能驱动。</li>
+<li>本次没有确认你的最终主板与网卡型号，未预装型号专用驱动。建议首次安装接有线网络；若没有网卡驱动，用另一台电脑从主板官网下载对应驱动，放到机械硬盘后安装。手机 USB 网络共享也可作为临时联网办法，取决于手机驱动支持。</li></ol>
+<h2>五、双击安装软件</h2><ol>
+<li>打开机械硬盘里的“装机”文件夹，双击 <b>00_校验安装包.cmd</b>，应全部显示校验通过。</li>
+<li>双击 <b>01_一键安装全部.cmd</b>。Windows 权限窗口点“是”，保持此窗口运行。系统安装阶段集中请求管理员权限，GitHub Desktop 和 Claude Code 在当前用户下安装。</li>
+<li>等待结果表。脚本自动准备 D 盘目录、Git 与 VC++ 运行库，逐项校验后安装；某项失败仍会继续其他项。不要同时运行多个安装入口。</li>
+<li>结果和详细日志保存在 <b>装机\日志\本次编号</b>。失败项可在网络恢复后双击对应分类入口重试。已有软件会保留并跳过，避免反复安装。</li>
+<li>安装后重启，打开桌面/开始菜单里的软件，自己登录账号。Gmail 是 Chrome 独立窗口入口；无需下载第三方“Gmail 安装包”。</li>
+<li>双击“安装沉浸式翻译”桌面入口，或“浏览器\添加沉浸式翻译.cmd”，在 Chrome 商店点“添加至 Chrome”并确认扩展权限。Chrome 自带翻译已开启推荐设置，也可在语言设置里选择“始终翻译英语”。</li>
+<li>微信、QQ 首次登录后，在设置的文件管理 / 存储位置中把聊天文件目录改到 <b>D:\UserData</b> 下相应文件夹。GitHub 仓库建议放 <b>D:\Projects</b>。不要整包剪切 Windows 的 Users 或 Program Files。</li></ol>
+<h2>六、哪些放 D，哪些仍会占 C</h2>
+<table><tr><th>项目</th><th>安排</th><th>说明</th></tr>
+<tr><td>Bandizip / Git / 微信 / LibreOffice</td><td>D:\Apps 下各自目录</td><td>使用厂家安装程序支持的目录参数。若电脑已装旧版，脚本保留旧版位置。</td></tr>
+<tr><td>Chrome</td><td>程序在 C；全新用户资料在 D:\UserData；下载在 D:\Downloads</td><td>通过当前用户 Chrome 策略指定资料目录，所以浏览器可能显示“由你的组织管理”。已有 Chrome 资料时保留原位置。</td></tr>
+<tr><td>Codex / ChatGPT、Claude 桌面版</td><td>Windows 管理的应用目录，通常在 C 盘</td><td>官方 MSIX 安装，不强行改 WindowsApps 权限或搬迁系统目录。</td></tr>
+<tr><td>GitHub Desktop / Claude Code</td><td>C 盘用户目录</td><td>官方每用户/原生安装方式；项目文件放 D:\Projects。Claude Code 原生安装不需要 Node.js 或 WSL。</td></tr>
+<tr><td>QQ</td><td>自动静默安装采用厂家默认目录</td><td>没有找到可靠的官方静默目录参数；若想把 QQ 程序也放 D，请<b>先</b>运行“通讯\QQ自选D盘安装.cmd”，在安装界面选 D:\Apps\QQ，再运行总入口即可跳过已有 QQ。</td></tr>
+<tr><td>VC++ 运行库、Windows 更新、用户配置</td><td>部分留在 C 盘</td><td>这是系统与应用的正常需要。安装脚本只把本次安装临时文件放 D:\Caches\InstallKit。</td></tr></table>
+<h2>七、Office 与账号</h2><p>已准备正版开源的 <b>LibreOffice 中文界面</b>，可处理文档、表格和演示，永久免费，无需激活。复杂 Office 宏、字体及版式可能与微软 Office 不完全一致。需要微软原版时，可用微软免费网页版，或使用你已有的 Microsoft 365 / Office 许可证安装桌面版。</p><p>Codex / ChatGPT、Claude Code 等服务的使用权限由你的账号、订阅和所在地区支持情况决定。安装包准备好不代表账号已开通。Google、GitHub、Anthropic、OpenAI 的网络可达性需要新电脑实际联网后验证。</p>
+<h2>八、验收与排错</h2><ul>
+<li><b>U 盘：</b>以“准备与验收记录”中的最终结果为准。文件复制与校验不能代替新主板实际 UEFI 启动测试，也不能证明标称 2 TB 的全盘容量。</li>
+<li><b>新电脑：</b>设备管理器无未知设备；C/D 容量符合安排；Windows 更新后可重启；能联网并正常显示分辨率。运行 winver 确认系统版本。</li>
+<li><b>软件：</b>逐个打开 Bandizip、微信、QQ、Chrome、办公套件、Codex、Claude、GitHub；在新终端运行 git --version 与 claude --version；登录并试用后才算新机实际验收通过。</li>
+<li><b>没有 U 盘启动项：</b>换主板后置 USB 接口，确认选 UEFI，检查 BIOS 中 USB/SSD 识别；保持 Secure Boot，先按主板手册排查。</li>
+<li><b>安装界面反复出现：</b>拔下安装 U 盘，选择 SSD 的 Windows Boot Manager。</li>
+<li><b>看不到 SSD：</b>先检查 BIOS 是否识别 SSD；涉及 RAID/VMD 时按主板官方说明准备驱动，不盲目切换已有系统的存储模式。</li>
+<li><b>脚本乱码/一闪而过：</b>保留整个“装机”文件夹，勿只复制一个 CMD；在 Windows 中双击 CMD 入口。权限提示要点“是”。无需永久放开 PowerShell 执行策略。</li>
+<li><b>某项失败：</b>查看对应日志；不要关闭 Defender 或乱用“修复激活”脚本。网络恢复后重试分类入口。MSIX 安装后若开始菜单未出现，先重启/重新登录一次。</li></ul>
+<h2>官方参考</h2><p><a href="https://www.microsoft.com/zh-cn/software-download/windows11">微软 Windows 11 下载</a> · <a href="https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/install-windows-from-a-usb-flash-drive?view=windows-11">微软 USB 安装与拆分 WIM 方法</a> · <a href="https://learn.chatgpt.com/docs/enterprise/windows-deployment">OpenAI Windows 官方部署文档</a> · <a href="https://code.claude.com/docs/en/setup">Claude Code 官方安装</a> · <a href="https://www.libreoffice.org/download/">LibreOffice</a> · <a href="https://docs.github.com/en/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop">GitHub Desktop 官方说明</a></p></main></html>

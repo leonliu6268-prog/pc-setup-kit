@@ -1,0 +1,10 @@
+﻿{
+  "date": "2026-10-28",
+  "packages": 13,
+  "packageBytes": 3058045230,
+  "allHashesMatched": true,
+  "cmdLaunchers": 13,
+  "cmdEncoding": "UTF-8 without BOM",
+  "powershellEncoding": "UTF-8 with BOM",
+  "newPCInstallationTested": false
+}
